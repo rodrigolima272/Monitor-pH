@@ -1,13 +1,13 @@
 * {
-    margin: 0;
-    padding: 0;
+    margin: 123;
+    padding: 5;
     box-sizing: border-box;
 }
 
 body {
     font-family: 'Roboto', sans-serif;
     line-height: 1.6;
-    color: #fff;
+    color: #0a0909;
     background: linear-gradient(135deg, #1a2980, #26d0ce);
     min-height: 100vh;
     overflow-x: hidden;
@@ -18,62 +18,18 @@ body {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100%;
+    width: 80%;
     height: 100%;
     z-index: -1;
     overflow: hidden;
 }
 
-/* Animações de peixes e bolhas */
-.fish {
-    position: absolute;
-    width: 40px;
-    height: 20px;
-    background-color: #ff6b6b;
-    border-radius: 50% 0 0 50%;
-    animation: swim 20s infinite linear;
-}
 
-.fish::before {
-    content: '';
-    position: absolute;
-    right: -10px;
-    top: 5px;
-    width: 15px;
+bubble-4 {
+    width: 50px;
     height: 10px;
-    background-color: #ff6b6b;
-    clip-path: polygon(0 0, 0 100%, 100% 50%);
-}
-
-.fish-1 {
-    top: 20%;
-    left: -50px;
-    background-color: #ff9ff3;
-    animation-delay: 0s;
-}
-
-.fish-2 {
-    top: 60%;
-    left: -80px;
-    background-color: #feca57;
-    animation-delay: 5s;
-    animation-duration: 25s;
-}
-
-.fish-3 {
-    top: 40%;
-    left: -120px;
-    background-color: #48dbfb;
-    animation-delay: 10s;
-    animation-duration: 30s;
-}
-
-@keyframes swim {
-    0% { transform: translateX(0) translateY(0) rotate(0deg); }
-    25% { transform: translateX(25vw) translateY(50px) rotate(5deg); }
-    50% { transform: translateX(50vw) translateY(0) rotate(0deg); }
-    75% { transform: translateX(75vw) translateY(-50px) rotate(-5deg); }
-    100% { transform: translateX(100vw) translateY(0) rotate(0deg); }
+    left: 30%;
+    animation-delay: 1s;
 }
 
 .bubble {
@@ -83,6 +39,13 @@ body {
     animation: float 8s infinite ease-in;
 }
 
+ {
+    position: relative;
+    background: rgba(255, 255, 255, 0.3);
+    border-rbubbleadius: 50%;
+    animation: float 8s infinite ease-in;
+    top: 50 ;
+}
 .bubble-1 {
     width: 15px;
     height: 15px;
@@ -104,6 +67,12 @@ body {
     animation-delay: 4s;
 }
 
+bubble-4 {
+    width: 50px;
+    height: 10px;
+    left: 30%;
+    animation-delay: 1s;
+}
 @keyframes float {
     0% {
         transform: translateY(100vh) translateX(0);
