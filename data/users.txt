@@ -1,0 +1,8 @@
+<<<<<<< HEAD
+vinicius.santos.ribeiro@gmail.com|Vinicius Ribeiro|||admin|2025-11-24 21:09:03
+teataeraed@sdofjsoef.com|teste|121231232233||user|2025-11-24 21:35:51
+gabriel@mackenzie.br|Gabriel Mendes||$2y$12$tu5DmUk46Bq2WftnP9PTXO2eD0SrN7/vkiGvZ3FKStwEN2m8yrPjK|admin|2025-11-24 23:27:36
+admin@aquateste.com|Administrador|11999999999|$2y$12$Q5EPame.MnBjVV/iwh4b/.2pf.ZeY/26iN0QbJ5N9FUeK.jTMtWAu|admin|2025-11-24 23:30:00
+=======
+rodrigo@rodrigo|rodrigo
+>>>>>>> 594e6a9505148377ab1cecf64ea872c581ce3b7d
